@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1271" viewBox="0 0 1280 1271">
+<g id="Pha 1 – Đặt vé – 1280">
+<rect id="Nền trang" x="0" y="0" width="1280" height="1271" fill="#0f172a"/>
+<g id="body">
+<rect id="body – nền" x="0.00" y="0.00" width="1280.00" height="1271.25" fill="#0f172a"/>
+<g id="header.site-header">
+<defs><filter id="bong6" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="rgb(0,0,0)" flood-opacity="0.4"/></filter></defs>
+<rect id="header.site-header – nền" x="0.00" y="0.00" width="1280.00" height="70.59" fill="#020617" filter="url(#bong6)"/>
+<rect id="header.site-header – viền dưới" x="0.00" y="69.59" width="1280.00" height="1.00" fill="#1e293b"/>
+<g id="div.container.header-inner">
+<g id="a.logo">
+<text x="64.00" y="42.46" font-family="Verdana" font-size="24" font-weight="bold" fill="#ffffff">Cine</text>
+<g id="span">
+<text x="116.02" y="42.46" font-family="Verdana" font-size="24" font-weight="bold" fill="#e11d48">Sao</text>
+</g>
+</g>
+<g id="nav.main-nav">
+<g id="ul">
+<g id="li">
+<g id="a">
+<text x="451.77" y="39.77" font-family="Verdana" font-size="16" font-weight="normal" fill="#cbd5e1">Trang chủ</text>
+</g>
+</g>
+<g id="li 2">
+<g id="a 2">
+<text x="547.22" y="39.77" font-family="Verdana" font-size="16" font-weight="normal" fill="#cbd5e1">Đang chiếu</text>
+</g>
+</g>
+<g id="li 3">
+<g id="a 3">
+<text x="652.17" y="39.77" font-family="Verdana" font-size="16" font-weight="normal" fill="#cbd5e1">Lịch chiếu</text>
+</g>
+</g>
+<g id="li 4">
+<g id="a.active">
+<text x="748.22" y="39.77" font-family="Verdana" font-size="16" font-weight="normal" fill="#f59e0b">Đặt vé</text>
+</g>
+</g>
+</g>
+</g>
+<g id="a.btn.btn-primary">
+<rect id="a.btn.btn-primary – nền" x="1086.19" y="12.00" width="129.81" height="45.59" rx="22.80" fill="#e11d48"/>
+<text x="1106.19" y="39.77" font-family="Verdana" font-size="16" font-weight="bold" fill="#ffffff">Đặt vé ngay</text>
+</g>
+</g>
+</g>
+<g id="main.container">
+<g id="h1">
+<text x="64.00" y="142.75" font-family="Georgia" font-size="44" font-weight="bold" fill="#ffffff">Đặt vé xem phim</text>
+</g>
+<g id="form.booking-form">
+<g id="fieldset">
+<rect id="fieldset – nền" x="64.50" y="185.03" width="1151.00" height="314.38" rx="12.00" fill="#111827" stroke="#334155" stroke-width="1"/>
+<g id="legend">
+<rect id="legend – nền" x="89.00" y="184.53" width="182.22" height="25.59" fill="#111827"/>
+<text x="97.00" y="202.30" font-family="Verdana" font-size="16" font-weight="bold" fill="#f59e0b">Thông tin khách hàng</text>
+</g>
+<g id="p">
+<g id="label">
+<text x="89.00" y="263.89" font-family="Verdana" font-size="16" font-weight="normal" fill="#e2e8f0">Họ tên</text>
+</g>
+<g id="input#ho-ten">
+<rect id="input#ho-ten – nền" x="89.50" y="272.22" width="1101.00" height="35.00" rx="6.00" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+</g>
+</g>
+<g id="p 2">
+<g id="label 2">
+<text x="89.00" y="341.49" font-family="Verdana" font-size="16" font-weight="normal" fill="#e2e8f0">Email</text>
+</g>
+<g id="input#email">
+<rect id="input#email – nền" x="89.50" y="349.81" width="1101.00" height="35.00" rx="6.00" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+</g>
+</g>
+<g id="p 3">
+<g id="label 3">
+<text x="89.00" y="419.08" font-family="Verdana" font-size="16" font-weight="normal" fill="#e2e8f0">Số điện thoại</text>
+</g>
+<g id="input#dien-thoai">
+<rect id="input#dien-thoai – nền" x="89.50" y="427.41" width="1101.00" height="35.00" rx="6.00" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+<text x="97.00" y="450.51" font-family="Verdana" font-size="16" fill="#757575">0912345678</text>
+</g>
+</g>
+</g>
+<g id="fieldset 2">
+<rect id="fieldset 2 – nền" x="64.50" y="524.41" width="1151.00" height="444.97" rx="12.00" fill="#111827" stroke="#334155" stroke-width="1"/>
+<g id="legend 2">
+<rect id="legend 2 – nền" x="89.00" y="523.91" width="79.12" height="25.59" fill="#111827"/>
+<text x="97.00" y="541.68" font-family="Verdana" font-size="16" font-weight="bold" fill="#f59e0b">Chọn vé</text>
+</g>
+<g id="p 4">
+<g id="label 4">
+<text x="89.00" y="609.27" font-family="Verdana" font-size="16" font-weight="normal" fill="#e2e8f0">Phim</text>
+</g>
+<g id="select#phim">
+<rect id="select#phim – nền" x="237.95" y="586.00" width="272.00" height="36.00" rx="6.00" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+<text x="245.45" y="609.60" font-family="Verdana" font-size="16" fill="#757575">-- Chọn phim --</text>
+<g id="option">
+</g>
+<g id="optgroup">
+<g id="option 2">
+</g>
+<g id="option 3">
+</g>
+<g id="option 4">
+</g>
+</g>
+<g id="optgroup 2">
+<g id="option 5">
+</g>
+</g>
+</g>
+</g>
+<g id="p 5">
+<g id="label 5">
+<text x="89.00" y="662.27" font-family="Verdana" font-size="16" font-weight="normal" fill="#e2e8f0">Ngày xem</text>
+</g>
+<g id="input#ngay-xem">
+<rect id="input#ngay-xem – nền" x="237.95" y="639.00" width="158.00" height="37.00" rx="6.00" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+<text x="245.45" y="663.10" font-family="Verdana" font-size="16" fill="#757575">mm/dd/yyyy</text>
+</g>
+</g>
+<g id="p 6">
+<g id="label 6">
+<text x="89.00" y="715.27" font-family="Verdana" font-size="16" font-weight="normal" fill="#e2e8f0">Số vé</text>
+</g>
+<g id="input#so-ve">
+<rect id="input#so-ve – nền" x="237.95" y="693.00" width="70.00" height="35.00" rx="6.00" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+<text x="245.45" y="716.10" font-family="Verdana" font-size="16" fill="#757575">2</text>
+</g>
+</g>
+<g id="p 7">
+<text x="89.00" y="762.27" font-family="Verdana" font-size="16" font-weight="normal" fill="#e2e8f0">Định dạng:</text>
+<g id="input#dd-2d">
+<rect id="input#dd-2d – nền" x="175.84" y="749.50" width="13.00" height="13.00" rx="6.50" fill="#0f172a"/>
+<circle cx="182.34" cy="756.00" r="6.00" fill="#ffffff" stroke="#767676"/>
+<circle cx="182.34" cy="756.00" r="3.25" fill="#0b57d0"/>
+</g>
+<g id="label 7">
+<text x="196.30" y="762.27" font-family="Verdana" font-size="16" font-weight="normal" fill="#e2e8f0">2D</text>
+</g>
+<g id="input#dd-3d">
+<rect id="input#dd-3d – nền" x="246.20" y="749.50" width="13.00" height="13.00" rx="6.50" fill="#0f172a"/>
+<circle cx="252.70" cy="756.00" r="6.00" fill="#ffffff" stroke="#767676"/>
+</g>
+<g id="label 8">
+<text x="266.66" y="762.27" font-family="Verdana" font-size="16" font-weight="normal" fill="#e2e8f0">3D</text>
+</g>
+<g id="input#dd-imax">
+<rect id="input#dd-imax – nền" x="316.56" y="749.50" width="13.00" height="13.00" rx="6.50" fill="#0f172a"/>
+<circle cx="323.06" cy="756.00" r="6.00" fill="#ffffff" stroke="#767676"/>
+</g>
+<g id="label 9">
+<text x="337.02" y="762.27" font-family="Verdana" font-size="16" font-weight="normal" fill="#e2e8f0">IMAX</text>
+</g>
+</g>
+<g id="p 8">
+<text x="89.00" y="803.86" font-family="Verdana" font-size="16" font-weight="normal" fill="#e2e8f0">Combo:</text>
+<g id="input#cb-bap">
+<rect id="input#cb-bap – nền" x="153.47" y="791.09" width="13.00" height="13.00" fill="#0f172a"/>
+<rect x="153.97" y="791.59" width="12.00" height="12.00" rx="2" fill="#ffffff" stroke="#767676"/>
+</g>
+<g id="label 10">
+<text x="173.92" y="803.86" font-family="Verdana" font-size="16" font-weight="normal" fill="#e2e8f0">Bắp rang</text>
+</g>
+<g id="input#cb-nuoc">
+<rect id="input#cb-nuoc – nền" x="267.31" y="791.09" width="13.00" height="13.00" fill="#0f172a"/>
+<rect x="267.81" y="791.59" width="12.00" height="12.00" rx="2" fill="#ffffff" stroke="#767676"/>
+</g>
+<g id="label 11">
+<text x="287.77" y="803.86" font-family="Verdana" font-size="16" font-weight="normal" fill="#e2e8f0">Nước ngọt</text>
+</g>
+</g>
+<g id="p 9">
+<g id="label 12">
+<text x="89.00" y="845.46" font-family="Verdana" font-size="16" font-weight="normal" fill="#e2e8f0">Ghi chú</text>
+</g>
+<g id="textarea#ghi-chu">
+<rect id="textarea#ghi-chu – nền" x="89.50" y="853.78" width="1101.00" height="71.00" rx="6.00" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+</g>
+</g>
+</g>
+<g id="p.form-actions">
+<g id="button">
+<rect id="button – nền" x="64.00" y="994.88" width="119.83" height="35.00" rx="17.50" fill="#e11d48"/>
+<text x="88.00" y="1017.02" font-family="Verdana" font-size="13.3333" font-weight="bold" fill="#ffffff">Thanh toán</text>
+</g>
+<g id="button 2">
+<rect id="button 2 – nền" x="200.78" y="994.38" width="100.84" height="36.00" rx="18.50" fill="none" stroke="#475569" stroke-width="1"/>
+<text x="225.28" y="1017.02" font-family="Verdana" font-size="13.3333" font-weight="bold" fill="#ffffff">Nhập lại</text>
+</g>
+</g>
+</g>
+</g>
+<g id="footer.site-footer">
+<rect id="footer.site-footer – nền" x="0.00" y="1062.88" width="1280.00" height="208.38" fill="#020617"/>
+<rect id="footer.site-footer – viền trên" x="0.00" y="1062.88" width="1280.00" height="1.00" fill="#1e293b"/>
+<g id="div.container.footer-inner">
+<g id="div.footer-col">
+<g id="h3">
+<text x="64.00" y="1121.88" font-family="Georgia" font-size="18.72" font-weight="bold" fill="#ffffff">CineSao</text>
+</g>
+<g id="p 10">
+<text x="64.00" y="1161.04" font-family="Verdana" font-size="16" font-weight="normal" fill="#94a3b8">Rạp chiếu phim 6 phòng, âm thanh Dolby Atmos.</text>
+</g>
+</g>
+<g id="div.footer-col 2">
+<g id="h3 2">
+<text x="458.66" y="1121.88" font-family="Georgia" font-size="18.72" font-weight="bold" fill="#ffffff">Liên hệ</text>
+</g>
+<g id="p 11">
+<text x="458.66" y="1161.04" font-family="Verdana" font-size="16" font-weight="normal" fill="#94a3b8">25 Lý Thường Kiệt, Hà Nội</text>
+<text x="458.66" y="1186.63" font-family="Verdana" font-size="16" font-weight="normal" fill="#94a3b8">Hotline: 1900 6868</text>
+<g id="br">
+</g>
+</g>
+</g>
+<g id="div.footer-col 3">
+<g id="h3 3">
+<text x="853.33" y="1121.88" font-family="Georgia" font-size="18.72" font-weight="bold" fill="#ffffff">Theo dõi</text>
+</g>
+<g id="p 12">
+<g id="a 4">
+<text x="853.33" y="1161.04" font-family="Verdana" font-size="16" font-weight="normal" fill="#f59e0b" text-decoration="underline">Facebook CineSao</text>
+</g>
+</g>
+</g>
+</g>
+<g id="p.copyright">
+<text x="517.17" y="1248.60" font-family="Verdana" font-size="13" font-weight="normal" fill="#94a3b8">© 2026 CineSao. Giờ mở cửa 8:00–23:30.</text>
+</g>
+</g>
+</g>
+</g></svg>

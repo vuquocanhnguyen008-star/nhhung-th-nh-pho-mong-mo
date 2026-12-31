@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đặt vé – CineSao</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, liên kết css/style.css -->
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Cine<span>Sao</span></a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="index.html#dang-chieu">Đang chiếu</a></li>
+          <li><a href="index.html#lich-chieu">Lịch chiếu</a></li>
+          <li><a class="active" href="dat-ve.html">Đặt vé</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary" href="dat-ve.html">Đặt vé ngay</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Đặt vé xem phim</h1>
+    <!-- HOAN_THIEN (Mục 4.3): thêm method, action; chia các ô vào 2 fieldset có legend theo bảng trong đề -->
+    <form class="booking-form" method="post" action="xac-nhan.html">
+     
+      <p>
+        <label for="ho-ten">Họ tên</label>
+        <input type="text" id="ho-ten" name="ho_ten" required maxlength="50">
+      </p>
+      <p>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="id" required>
+      </p>
+
+      <p>
+      <label for="dien-thoai">Số điện thoại</label>
+      <input type="tel" id="dien-thoai" name="dien_thoai" pattern="0[0-9]{9}" required>
+      </p>
+
+       <p>
+      <label for="phim">Phim</label>
+      <Select id="phim" name="phim" required>
+  <option value="">---Chọn phim---</option>
+  <option value="sao-bang">Hành trình sao băng</option>
+  <option value="meo-mun">Biệt đội mèo mun</option>
+  <option value="can-nha">Căn nhà bí ẩn</option>
+      </Select>
+      </p>
+      <p>
+<label for="so-ve">Số vé</label>
+<input type="number" id="so-ve" name="so_ve" min="1" max="8" value="2" required>
+ </p>
+
+<fieldset>
+    <legend>Định dạng:</legend>
+
+    <input type="radio" id="dd-3d"
+           name="dinh_dang" value="3D" checked>
+    <label for="dd-3d">3D</label>
+
+    <input type="radio" id="dd-imax"
+           name="dinh_dang" value="IMAX">
+    <label for="dd-imax">IMAX</label>
+</fieldset>
+
+
+<p>
+  <label for="ghi-chu">Ghi chú</label>
+  <textarea id=""ghi-chu" name="ghi_chu" row="3" maxlength="150"></textarea>
+</p>
+
+        </p>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="id" required>
+      </p>
+
+      <p>
+        <label for="ngay-xem">Ngày xem</label>
+        <input type="date" id="ngay-xem" name="ngay_xem" required>
+      </p>
+      <!-- HOAN_THIEN (Mục 4.3): ô so_ve -->
+      <p>
+        Định dạng:
+        <input type="radio" id="dd-2d" name="dinh_dang" value="2D" checked> <label for="dd-2d">2D</label>
+        <!-- HOAN_THIEN (Mục 4.3): radio 3D và IMAX -->
+      </p>
+      <p>
+        Combo:
+        <input type="checkbox" id="cb-bap" name="combo" value="bap"> <label for="cb-bap">Bắp rang</label>
+        <input type="checkbox" id="cb-nuoc" name="combo" value="nuoc"> <label for="cb-nuoc">Nước ngọt</label>
+      </p>
+      <!-- HOAN_THIEN (Mục 4.3): ô ghi_chu; thẻ <p class="form-actions"> chứa nút Thanh toán và Nhập lại -->
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h3>CineSao</h3>
+        <p>Rạp chiếu phim 6 phòng, âm thanh Dolby Atmos.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Liên hệ</h3>
+        <p>25 Lý Thường Kiệt, Hà Nội<br>Hotline: 1900 6868</p>
+      </div>
+      <div class="footer-col">
+        <h3>Theo dõi</h3>
+        <p><a href="https://www.facebook.com/cinesao" target="_blank" rel="noopener">Facebook CineSao</a></p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 CineSao. Giờ mở cửa 8:00–23:30.</p>
+  </footer>
+</body>
+
+</html>
